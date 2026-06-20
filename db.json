@@ -1,0 +1,187 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "123",
+      "role": "admin",
+      "balance": 99999,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "username": "fallen",
+      "password": "123",
+      "role": "user",
+      "balance": 1000,
+      "createdAt": "2026-06-01T00:00:00.000Z",
+      "lastLoginBonus": "2026-06-19",
+      "totalWins": 0,
+      "totalLosses": 1,
+      "totalProfit": -100
+    },
+    {
+      "id": "3",
+      "username": "s1mple",
+      "password": "123",
+      "role": "user",
+      "balance": 1000,
+      "createdAt": "2026-06-01T00:00:00.000Z",
+      "lastLoginBonus": null,
+      "totalWins": 0,
+      "totalLosses": 0,
+      "totalProfit": 0
+    },
+    {
+      "username": "pedro",
+      "password": "senha123",
+      "role": "user",
+      "balance": 400,
+      "createdAt": "2026-06-19T20:31:23.905Z",
+      "lastLoginBonus": "2026-06-19",
+      "totalWins": 1,
+      "totalLosses": 1,
+      "totalProfit": -100,
+      "id": "y3JGeLCiiEQ"
+    }
+  ],
+  "events": [
+    {
+      "id": "1",
+      "game": "CS2",
+      "teamA": "FURIA",
+      "teamB": "NAVI",
+      "oddsA": 1.8,
+      "oddsB": 2.1,
+      "status": "finished",
+      "score": "3-0",
+      "winner": "teamA"
+    },
+    {
+      "id": "2",
+      "game": "Valorant",
+      "teamA": "LOUD",
+      "teamB": "Sentinels",
+      "oddsA": 1.5,
+      "oddsB": 2.5,
+      "status": "finished",
+      "score": "2-1",
+      "winner": "teamA"
+    },
+    {
+      "id": "3",
+      "game": "CS2",
+      "teamA": "MiBR",
+      "teamB": "Astralis",
+      "oddsA": 2,
+      "oddsB": 1.7,
+      "status": "open",
+      "score": "0-0",
+      "winner": null
+    },
+    {
+      "game": "Valorant",
+      "teamA": "FURIA",
+      "teamB": "LOUD",
+      "oddsA": 2,
+      "oddsB": 1.2,
+      "status": "open",
+      "score": "0-0",
+      "winner": null,
+      "id": "b_UVHPxOwlQ"
+    }
+  ],
+  "bets": [
+    {
+      "userId": "y3JGeLCiiEQ",
+      "eventId": "1",
+      "choice": "teamB",
+      "amount": 200,
+      "odds": 2.1,
+      "status": "lost",
+      "payout": 0,
+      "createdAt": "2026-06-19T20:31:45.950Z",
+      "id": "zRa-WZDsFO4"
+    }
+  ],
+  "challenges": [
+    {
+      "creatorId": "y3JGeLCiiEQ",
+      "creatorUsername": "pedro",
+      "opponentId": "2",
+      "opponentUsername": "fallen",
+      "eventId": "2",
+      "game": "Valorant",
+      "teamA": "LOUD",
+      "teamB": "Sentinels",
+      "creatorChoice": "teamA",
+      "opponentChoice": "teamB",
+      "amount": 100,
+      "status": "finished",
+      "winnerId": "y3JGeLCiiEQ",
+      "createdAt": "2026-06-19T20:32:28.986Z",
+      "acceptedAt": "2026-06-19T20:33:33.708Z",
+      "resolvedAt": "2026-06-19T20:35:38.161Z",
+      "id": "pwzGj9ngrhU"
+    }
+  ],
+  "transactions": [
+    {
+      "userId": "2",
+      "type": "bonus",
+      "amount": 50,
+      "description": "Bonus diario de login",
+      "createdAt": "2026-06-18T21:35:39.411Z",
+      "id": "Skh06YEzS-s"
+    },
+    {
+      "userId": "y3JGeLCiiEQ",
+      "type": "bonus",
+      "amount": 500,
+      "description": "Bonus de boas-vindas",
+      "createdAt": "2026-06-19T20:31:23.911Z",
+      "id": "F3OgMov9U2o"
+    },
+    {
+      "userId": "y3JGeLCiiEQ",
+      "type": "bet",
+      "amount": -200,
+      "description": "Aposta: FURIA vs NAVI (NAVI)",
+      "createdAt": "2026-06-19T20:31:45.961Z",
+      "id": "0Iyz7LQfnvU"
+    },
+    {
+      "userId": "y3JGeLCiiEQ",
+      "type": "challenge_lock",
+      "amount": -100,
+      "description": "Clutch Challenge criado: LOUD vs Sentinels",
+      "createdAt": "2026-06-19T20:32:28.998Z",
+      "id": "R_IUkzfLSPc"
+    },
+    {
+      "userId": "2",
+      "type": "bonus",
+      "amount": 50,
+      "description": "Bonus diario de login",
+      "createdAt": "2026-06-19T20:33:18.506Z",
+      "id": "3nCz3q35QlQ"
+    },
+    {
+      "userId": "2",
+      "type": "challenge_lock",
+      "amount": -100,
+      "description": "Clutch Challenge aceito: LOUD vs Sentinels",
+      "createdAt": "2026-06-19T20:33:33.718Z",
+      "id": "y8Jyl-zomFI"
+    },
+    {
+      "userId": "y3JGeLCiiEQ",
+      "type": "challenge_win",
+      "amount": 200,
+      "description": "Clutch Challenge vencido: LOUD vs Sentinels",
+      "createdAt": "2026-06-19T20:35:38.174Z",
+      "id": "4pkxX3IlshA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap');
+
+:root {
+  --gold-50: #FDF8E8;
+  --gold-100: #F5E6B8;
+  --gold-200: #EDD488;
+  --gold-300: #E5C258;
+  --gold-400: #D4A843;
+  --gold-500: #B8922E;
+  --gold-600: #9A7A1F;
+  --gold-700: #7C6218;
+  --gold-800: #5E4A11;
+  --gold-900: #40320A;
+}
+
+body {
+  background-color: #0A0A0F;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0A0A0F;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A2A35;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-600);
+}
+
+::selection {
+  background: rgba(212, 168, 67, 0.3);
+  color: #fff;
+}
+
+.font-tactical {
+  font-family: 'Rajdhani', 'Inter', sans-serif;
+}
+
+.card-premium {
+  background: linear-gradient(145deg, #111118 0%, #0D0D14 100%);
+  border: 1px solid #1A1A25;
+  transition: all 0.3s ease;
+}
+.card-premium:hover {
+  border-color: rgba(212, 168, 67, 0.3);
+  box-shadow: 0 0 20px rgba(212, 168, 67, 0.05);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #D4A843 0%, #B8922E 100%);
+  color: #0A0A0F;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+.btn-gold:hover {
+  background: linear-gradient(135deg, #E5C258 0%, #D4A843 100%);
+  box-shadow: 0 4px 15px rgba(212, 168, 67, 0.3);
+}
+.btn-gold:disabled {
+  opacity: 0.5;
+  box-shadow: none;
+}
+
+.btn-outline-gold {
+  background: transparent;
+  border: 1px solid rgba(212, 168, 67, 0.4);
+  color: var(--gold-400);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.btn-outline-gold:hover {
+  background: rgba(212, 168, 67, 0.1);
+  border-color: var(--gold-400);
+}
+
+.crosshair {
+  position: relative;
+}
+.crosshair::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  transform: translate(-50%, -50%);
+  border: 2px solid rgba(212, 168, 67, 0.15);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.crosshair::after {
+  content: '+';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: rgba(212, 168, 67, 0.2);
+  font-size: 24px;
+  font-weight: 300;
+  pointer-events: none;
+}
+
+.gold-glow {
+  text-shadow: 0 0 20px rgba(212, 168, 67, 0.3);
+}
+
+.bg-pattern {
+  background-image:
+    linear-gradient(rgba(212, 168, 67, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 168, 67, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.gold-border-b {
+  border-bottom: 1px solid transparent;
+  border-image: linear-gradient(90deg, transparent, rgba(212, 168, 67, 0.3), transparent) 1;
+}
+
+.badge-gold {
+  background: rgba(212, 168, 67, 0.15);
+  color: var(--gold-300);
+  border: 1px solid rgba(212, 168, 67, 0.25);
+}
+
+.table-premium th {
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.8rem;
+  color: #6B6B7B;
+}
+
+.table-premium td {
+  font-size: 0.875rem;
+}
+
+.stat-card {
+  background: linear-gradient(145deg, #111118 0%, #0D0D14 100%);
+  border: 1px solid #1A1A25;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
